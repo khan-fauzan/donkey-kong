@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#13221b" />
+    <title>Greenhouse Sprayer</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <main class="shell" aria-label="Greenhouse Sprayer game">
+      <section class="game-stage">
+        <canvas id="game" width="960" height="720" aria-label="WebGL game canvas"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="panel">
+            <h1>Greenhouse Sprayer</h1>
+            <p>Stanley is on shift.</p>
+            <button id="startButton" type="button">Start Game</button>
+          </div>
+        </div>
+      </section>
+      <aside class="hud" aria-label="Game status">
+        <div>
+          <span>Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div>
+          <span>Bonus</span>
+          <strong id="bonus">5000</strong>
+        </div>
+        <div>
+          <span>Lives</span>
+          <strong id="lives">3</strong>
+        </div>
+        <div>
+          <span>Level</span>
+          <strong id="level">1</strong>
+        </div>
+        <div>
+          <span>Sprayer</span>
+          <strong id="sprayer">Normal</strong>
+        </div>
+      </aside>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

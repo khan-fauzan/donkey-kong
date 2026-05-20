@@ -1,0 +1,12 @@
+version: 1.0
+runtime: nodejs20
+build:
+  commands:
+    build:
+      - echo "Static WebGL game; no build step required."
+run:
+  runtime-version: 20
+  command: node server.mjs
+  network:
+    port: 80
+    env: PORT
